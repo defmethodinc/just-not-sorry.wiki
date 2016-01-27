@@ -7,6 +7,8 @@ git remote add upstream git@github.com:<contributor>/just-not-sorry.git
 git pull upstream <contributor branch>
 ```
 Resolve merge conflicts
+Verify change works in local version of extension
+Run tests via `SpecRunner.html`
 ```
 git add .
 git commit -v
